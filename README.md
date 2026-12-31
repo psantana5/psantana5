@@ -3,7 +3,7 @@
 Linux Specialist, CDN Team at GlobalConnect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/psantana5/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square\&logo=medium\&logoColor=white)](https://medium.com/@psantana5_)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square\&logo=medium\&logoColor=white)](https://medium.com/@psantana5)
 
 ## About
 
